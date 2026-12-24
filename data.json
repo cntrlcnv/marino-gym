@@ -1,23 +1,23 @@
 [
   {
     "LocationName": "SquashBusters - 4th Floor",
-    "CountOfParticipants": 5,
-    "PercetageCapacity": 8,
-    "IsClosed": false,
-    "FacilityId": 999,
-    "FacilityName": "SquashBusters",
-    "LastUpdatedDateAndTime": "2026-12-23T20:02:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
-  },
-  {
-    "LocationName": "Studio A",
     "CountOfParticipants": 0,
     "PercetageCapacity": 0,
     "IsClosed": false,
+    "FacilityId": 999,
+    "FacilityName": "SquashBusters",
+    "LastUpdatedDateAndTime": "2026-12-23T22:55:00.000Z",
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
+  },
+  {
+    "LocationName": "Studio A",
+    "CountOfParticipants": 1,
+    "PercetageCapacity": 3,
+    "IsClosed": false,
     "FacilityId": 1068,
     "FacilityName": "UREC",
-    "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "LastUpdatedDateAndTime": "2026-12-23T20:16:00.000Z",
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "Studio B",
@@ -26,18 +26,18 @@
     "IsClosed": false,
     "FacilityId": 1068,
     "FacilityName": "UREC",
-    "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "LastUpdatedDateAndTime": "2026-12-23T20:16:00.000Z",
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "2nd Floor",
-    "CountOfParticipants": 9,
-    "PercetageCapacity": 9,
+    "CountOfParticipants": 10,
+    "PercetageCapacity": 10,
     "IsClosed": false,
     "FacilityId": 1068,
     "FacilityName": "UREC",
-    "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "LastUpdatedDateAndTime": "2026-12-23T20:16:00.000Z",
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "Gymnasium",
@@ -47,7 +47,7 @@
     "FacilityId": 1068,
     "FacilityName": "UREC",
     "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "3rd Floor Weight Room",
@@ -57,7 +57,7 @@
     "FacilityId": 1068,
     "FacilityName": "UREC",
     "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "3rd Floor Select & Cardio",
@@ -67,16 +67,16 @@
     "FacilityId": 1068,
     "FacilityName": "UREC",
     "LastUpdatedDateAndTime": "2026-12-23T19:10:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   },
   {
     "LocationName": "1st Floor Weight Room",
-    "CountOfParticipants": 1,
-    "PercetageCapacity": 3,
+    "CountOfParticipants": 6,
+    "PercetageCapacity": 17,
     "IsClosed": false,
     "FacilityId": 1068,
     "FacilityName": "UREC",
-    "LastUpdatedDateAndTime": "2026-12-23T20:02:00.000Z",
-    "FetchedAt": "2026-12-23T20:14:13.852Z"
+    "LastUpdatedDateAndTime": "2026-12-23T22:01:00.000Z",
+    "FetchedAt": "2026-12-24T00:20:42.931Z"
   }
 ]
